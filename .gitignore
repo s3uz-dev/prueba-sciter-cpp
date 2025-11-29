@@ -1,0 +1,8 @@
+dist/
+build/
+generated/
+
+sciter-js-sdk-main
+
+*.zip
+*.tar.gz

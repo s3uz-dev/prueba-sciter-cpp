@@ -1,0 +1,49 @@
+<html window-resizable="true" window-width="600px" window-height="400px">
+
+<head>
+    <title>Mi Primera App Sciter</title>
+    <style>
+        body {
+            font-family: system-ui;
+            background: #f0f0f0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+    <script>
+        document.on("click", "button", function () {
+            document.$("h1").innerText = "Has hecho clic! Sciter funciona.";
+        });
+    </script>
+</head>
+
+<body>
+    <h1>Hola Mundo Sciter nelson!</h1>
+    <p>Esta es una prueba básica.</p>
+    <button>Haz clic aquí</button>
+</body>
+
+</html>
+
